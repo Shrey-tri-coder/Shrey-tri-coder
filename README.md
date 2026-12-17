@@ -1,4 +1,4 @@
-# Hi, I'm Shreyansh 👋
+# Hi, I'm Shreyansh
 
 B.Tech. Civil Engineering at **IIT Bombay** (2024–2028), with minors in **Computer Science** and **Systems & Control**.
 
